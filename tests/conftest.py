@@ -6,6 +6,8 @@ from fincli.config import Settings
 from fincli.models import Transaction, TransactionType
 from fincli.storage import TransactionRepository
 
+DEFAULT_DAY = date(2026, 12, 1)
+
 
 @pytest.fixture
 def settings(tmp_path):
@@ -20,7 +22,7 @@ def repo(settings):
 @pytest.fixture
 def make_tx():
     def factory(amount=1000, category="mercado", kind=TransactionType.EXPENSE,
-                day=date(2026, 12, 1), description=""):
+                day=DEFAULT_DAY, description=""):
         return Transaction(
             amount_cents=amount,
             category=category,
