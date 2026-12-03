@@ -1,7 +1,7 @@
 # CLI-de-finan-as-em-Python
 CLI de finanças  em Python, com SQLite e só a biblioteca padrão, sem dependências externas.
 
-[![CI](https://github.com/SEU-USUARIO/fincli/actions/workflows/ci.yml/badge.svg)](https://github.com/SEU-USUARIO/fincli/actions)
+[![CI](https://github.com/bpaulino5/CLI-de-financas-em-Python/actions/workflows/ci.yml/badge.svg)](https://github.com/bpaulino5/CLI-de-financas-em-Python/actions)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
