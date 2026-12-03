@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 DEFAULT_DB_PATH = Path.home() / ".fincli" / "fincli.db"
+DEFAULT_ENV_FILE = Path(".env")
 
 
 @dataclass(frozen=True)
@@ -18,7 +19,7 @@ class Settings:
 
 
 def load_env_file(
-    path: Path = Path(".env"),
+    path: Path = DEFAULT_ENV_FILE,
     environ: MutableMapping[str, str] | None = None,
 ) -> None:
     """Lê linhas CHAVE=valor de um .env.
@@ -38,7 +39,7 @@ def load_env_file(
 
 def load_settings(
     environ: MutableMapping[str, str] | None = None,
-    env_file: Path = Path(".env"),
+    env_file: Path = DEFAULT_ENV_FILE,
 ) -> Settings:
     environ = os.environ if environ is None else environ
     load_env_file(env_file, environ)
