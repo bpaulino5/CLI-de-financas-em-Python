@@ -1,0 +1,5 @@
+id,date,type,category,amount,description
+4,2026-12-18,despesa,lazer,89.00,Cinema
+3,2026-12-18,despesa,mercado,129.90,Compras da semana
+2,2026-12-18,despesa,alimentacao,45.90,Almoço
+1,2026-12-18,receita,salario,3500.00,Salário de dezembro
