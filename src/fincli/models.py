@@ -1,7 +1,8 @@
 """Modelos de domínio e regras de validação.
 
 Esta camada não conhece SQLite nem argarpse: só regras de negócio.
-Valores monetários são guardados em Centavos (int) para evitar erros de arredondamento que acontecem comm float.
+Valores monetários são guardados em Centavos (int) para evitar erros 
+de arredondamento que acontecem comm float.
 """
 
 from __future__ import annotations
