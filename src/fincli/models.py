@@ -9,10 +9,10 @@ from __future__ import annotations
 from calendar import monthrange
 from dataclasses import dataclass
 from datetime import date
-from decimal import ROUND_HALF_UP, Decimal, IncalidOperation
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 from enum import Enum
 
-class FinClinError(Exception):
+class FinCliError(Exception):
   """Base de todos os erros esperados da aplicação."""
 
 class ValidationError(FinCliError):
